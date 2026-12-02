@@ -1,0 +1,4 @@
+interface:
+  display_name: "三格无声故事"
+  short_description: "把一个主题变成三格连贯、无需文字也能读懂的图像故事"
+  default_prompt: "用 $silent-three-panel-story 把我给的主题画成三格无声故事。"
